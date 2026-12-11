@@ -1,0 +1,13 @@
+{
+  "name": "eventflo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Eventflo event management for Insomnia Marketing Innovation",
+  "dependencies": {
+    "@netlify/database": ">=0.5.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

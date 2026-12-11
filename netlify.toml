@@ -1,0 +1,8 @@
+# Eventflo on Netlify: static site in /public, API function in /netlify/functions,
+# database schema in /netlify/database/migrations (applied automatically on deploy).
+[build]
+  publish = "public"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
